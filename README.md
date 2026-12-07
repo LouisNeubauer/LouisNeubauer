@@ -201,7 +201,7 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 | Repository | What it is | Last update |
 |---|---|---|
 | **[thesis-monitor](https://github.com/LouisNeubauer/thesis-monitor)** | Agent that re-checks an investment thesis against new public filings after the stock is bought <sub>`Python`</sub> | today |
-| **[The-AI-Edge---Restaurant-Inspection](https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection)** | MIT 15.071 "The AI Edge" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk. | 13 days ago |
+| **[The-AI-Edge---Restaurant-Inspection](https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection)** | MIT 15.071 "The AI Edge" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk. | 14 days ago |
 
 <details>
 <summary><b>Recent public activity</b></summary>
@@ -212,7 +212,7 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 
 </details>
 
-<sub>Rebuilt automatically — last run 2026-12-06.</sub>
+<sub>Rebuilt automatically — last run 2026-12-07.</sub>
 
 <!-- LATEST-WORK:END -->
 
