@@ -206,13 +206,15 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 <details>
 <summary><b>Recent public activity</b></summary>
 
-- Created branch `claude/busy-cerf-w5i6uy` in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
-- Opened PR [#4](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Created branch `main` in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
+- Opened PR [#27](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Merged PR [#26](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Opened PR [#26](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Merged PR [#24](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Opened PR [#24](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
 
 </details>
 
-<sub>Rebuilt automatically — last run 2026-12-07.</sub>
+<sub>Rebuilt automatically — last run 2026-12-08.</sub>
 
 <!-- LATEST-WORK:END -->
 
