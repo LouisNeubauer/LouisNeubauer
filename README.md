@@ -201,16 +201,16 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 | Repository | What it is | Last update |
 |---|---|---|
 | **[thesis-monitor](https://github.com/LouisNeubauer/thesis-monitor)** | Agent that re-checks an investment thesis against new public filings after the stock is bought <sub>`Python`</sub> | today |
-| **[The-AI-Edge---Restaurant-Inspection](https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection)** | MIT 15.071 "The AI Edge" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk. | 14 days ago |
+| **[The-AI-Edge---Restaurant-Inspection](https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection)** | MIT 15.071 "The AI Edge" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk. | 15 days ago |
 
 <details>
 <summary><b>Recent public activity</b></summary>
 
+- Merged PR [#28](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Opened PR [#28](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Merged PR [#27](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
 - Opened PR [#27](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
 - Merged PR [#26](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Opened PR [#26](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Merged PR [#24](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Opened PR [#24](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
 
 </details>
 
