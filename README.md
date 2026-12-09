@@ -252,11 +252,11 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 <details>
 <summary><b>Recent public activity</b></summary>
 
-- Merged PR [#28](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Opened PR [#28](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Merged PR [#27](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Opened PR [#27](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
-- Merged PR [#26](undefined) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor) — 
+- Merged PR [#28](https://github.com/LouisNeubauer/thesis-monitor/pull/28) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
+- Opened PR [#28](https://github.com/LouisNeubauer/thesis-monitor/pull/28) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
+- Merged PR [#27](https://github.com/LouisNeubauer/thesis-monitor/pull/27) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
+- Opened PR [#27](https://github.com/LouisNeubauer/thesis-monitor/pull/27) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
+- Merged PR [#26](https://github.com/LouisNeubauer/thesis-monitor/pull/26) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
 
 </details>
 
