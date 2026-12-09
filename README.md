@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/charleslrt20/grok_hackathon"><img alt="Grok Bot Hackathon winner" src="https://img.shields.io/badge/%F0%9F%8F%86%20Winner-Grok%20Bot%20Hackathon-F59E0B?style=for-the-badge"></a>
+  <a href="https://louisneubauer.com"><img alt="louisneubauer.com" src="https://img.shields.io/badge/louisneubauer.com-0B1220?style=for-the-badge&logo=safari&logoColor=white"></a>
   <a href="CASE-STUDIES.md"><img alt="Case studies" src="https://img.shields.io/badge/Case%20studies-0B1220?style=for-the-badge&logo=readme&logoColor=white"></a>
   <a href="https://the-worlds-journal-v1.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-The%20World%27s%20Journal-10B981?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/louis-neubauer/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -271,5 +272,5 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 
 <p align="center">
   <b>Open to summer 2027 internships</b> in finance, applied AI and data-driven product.<br>
-  <a href="CASE-STUDIES.md">Case studies</a> · <a href="https://the-worlds-journal-v1.vercel.app">Live demo</a> · <a href="https://www.linkedin.com/in/louis-neubauer/">LinkedIn</a> · <a href="https://github.com/LouisNeubauer?tab=repositories">All repositories</a>
+  <a href="https://louisneubauer.com">louisneubauer.com</a> · <a href="CASE-STUDIES.md">Case studies</a> · <a href="https://the-worlds-journal-v1.vercel.app">Live demo</a> · <a href="https://www.linkedin.com/in/louis-neubauer/">LinkedIn</a> · <a href="https://github.com/LouisNeubauer?tab=repositories">All repositories</a>
 </p>
