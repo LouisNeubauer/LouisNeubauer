@@ -8,10 +8,14 @@
  * blank the profile.
  */
 
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const USER = process.env.PROFILE_USER || 'LouisNeubauer';
 const README = new URL('../README.md', import.meta.url);
+// An inventory of the public repositories, written on every run. A session
+// without GitHub credentials cannot list an account's repositories, so this
+// file is how the weekly pass discovers what is new. See docs/weekly-pass.md.
+const INVENTORY = new URL('../docs/public-repos.json', import.meta.url);
 const START = '<!-- LATEST-WORK:START -->';
 const END = '<!-- LATEST-WORK:END -->';
 const MAX_REPOS = 5;
@@ -146,6 +150,32 @@ export function render(repos, events) {
   return lines.join('\n');
 }
 
+async function writeInventory(repos) {
+  const rows = repos
+    .filter((r) => !r.private)
+    .map((r) => ({
+      name: r.full_name ?? `${r.owner?.login ?? ''}/${r.name}`,
+      description: r.description ?? null,
+      language: r.language ?? null,
+      topics: r.topics ?? [],
+      fork: Boolean(r.fork),
+      archived: Boolean(r.archived),
+      pushed_at: r.pushed_at ?? null,
+      url: r.html_url ?? null,
+    }))
+    .sort((a, b) => String(b.pushed_at).localeCompare(String(a.pushed_at)));
+
+  const next = `${JSON.stringify({ generated: new Date().toISOString().slice(0, 10), repos: rows }, null, 1)}\n`;
+  const current = await readFile(INVENTORY, 'utf8').catch(() => '');
+  // Ignore the date line when deciding whether anything really changed, so a
+  // run that found nothing new does not produce a commit.
+  const strip = (t) => t.replace(/"generated":\s*"[^"]*",?/, '');
+  if (strip(current) === strip(next)) return;
+  await mkdir(new URL('.', INVENTORY), { recursive: true });
+  await writeFile(INVENTORY, next);
+  console.log(`Public repository inventory updated (${rows.length} repositories).`);
+}
+
 async function main() {
   let repos = [];
   let events = [];
@@ -158,6 +188,8 @@ async function main() {
     console.error(`Could not reach the GitHub API — leaving README unchanged. ${err.message}`);
     return;
   }
+
+  await writeInventory(repos);
 
   const body = render(repos, Array.isArray(events) ? events : []);
   if (!body) {

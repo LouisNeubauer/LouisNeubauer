@@ -42,12 +42,12 @@ jobs:
 
       - name: Commit if anything changed
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md docs/public-repos.json; then
             echo "Nothing to update."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: refresh latest work"
+          git add README.md docs/public-repos.json
+          git commit -m "chore: refresh latest work and repository inventory"
           git push
