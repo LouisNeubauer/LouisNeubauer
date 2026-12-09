@@ -3,15 +3,17 @@
  "repos": [
   {
    "name": "nh13120/boston-restaurant-inspection-risk",
-   "context": "MIT 15.071 — The AI Edge, Fall 2026",
+   "context": "MIT 15.071 \u2014 The AI Edge, Fall 2026",
    "kind": "course project",
    "team": true
   },
   {
    "name": "charleslrt20/grok_hackathon",
-   "context": "Grok Bot Hackathon — Massachusetts Infrastructure, Bridges track",
+   "context": "Grok Bot Hackathon \u2014 Massachusetts Infrastructure, Bridges track",
    "kind": "hackathon",
-   "team": true
+   "team": true,
+   "result": "won",
+   "note": "The winning entry. The repository itself does not say so; Louis stated it. Keep the win visible on the profile."
   }
  ]
 }

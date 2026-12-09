@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520" role="img" aria-label="How the projects fit together: a production template feeding two shipped products, a knowledge layer feeding the tutor, and a research track from the course project into the thesis.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520" role="img" aria-label="How the projects fit together: a production template feeding two shipped products, a knowledge layer feeding the tutor, and a lane of team projects including the winning Grok hackathon entry.">
   <defs>
     <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B1220"/><stop offset="100%" stop-color="#0E1A2F"/>
@@ -66,8 +66,8 @@
   <text x="468" y="394" class="e" text-anchor="middle">audited, then rebuilt</text>
 
   <!-- LANE 4 : TEAM & RESEARCH -->
-  <text x="40" y="446" class="lane">TEAM &amp;</text>
-  <text x="40" y="462" class="lane">RESEARCH</text>
+  <text x="40" y="454" class="lane">TEAM</text>
+  <text x="40" y="470" class="lane">PROJECTS</text>
 
   <rect x="228" y="418" width="214" height="68" rx="10" fill="#7C2D12" stroke="#F97316"/>
   <text x="335" y="442" class="n" text-anchor="middle">Keystone</text>
@@ -79,15 +79,11 @@
   <text x="583" y="459" class="d" text-anchor="middle">Boston restaurants</text>
   <text x="583" y="475" class="t" text-anchor="middle">MIT 15.071 · TEAM</text>
 
-  <rect x="724" y="418" width="214" height="68" rx="10" fill="#7C2D12" stroke="#F97316"/>
-  <text x="831" y="442" class="n" text-anchor="middle">Bridge triage</text>
+  <rect x="724" y="418" width="214" height="68" rx="10" fill="#78350F" stroke="#FCD34D" stroke-width="2"/>
+  <text x="831" y="442" class="n" text-anchor="middle">🏆 Bridge triage</text>
   <text x="831" y="459" class="d" text-anchor="middle">cited draft work orders</text>
-  <text x="831" y="475" class="t" text-anchor="middle">GROK HACKATHON · TEAM</text>
+  <text x="831" y="475" class="t" text-anchor="middle" fill="#FCD34D">GROK HACKATHON · WON</text>
 
-  <rect x="972" y="418" width="226" height="68" rx="10" fill="#431407" stroke="#F97316"/>
-  <text x="1085" y="442" class="n" text-anchor="middle">Master&#8217;s thesis</text>
-  <text x="1085" y="459" class="d" text-anchor="middle">AI demand &amp; capital</text>
-  <text x="1085" y="475" class="t" text-anchor="middle">MIT SLOAN · SOLO</text>
 
   <!-- legend pill -->
   <rect x="1012" y="54" width="186" height="64" rx="10" fill="#0F172A" stroke="#1E293B"/>

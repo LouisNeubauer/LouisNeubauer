@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/charleslrt20/grok_hackathon"><img alt="Grok Bot Hackathon winner" src="https://img.shields.io/badge/%F0%9F%8F%86%20Winner-Grok%20Bot%20Hackathon-F59E0B?style=for-the-badge"></a>
   <a href="CASE-STUDIES.md"><img alt="Case studies" src="https://img.shields.io/badge/Case%20studies-0B1220?style=for-the-badge&logo=readme&logoColor=white"></a>
   <a href="https://the-worlds-journal-v1.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-The%20World%27s%20Journal-10B981?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/louis-neubauer/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/nh13120/boston-restaurant-inspection-risk"><img alt="Featured project" src="https://img.shields.io/badge/Featured%20project-6366F1?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -20,6 +20,29 @@
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🏆 Bridge Inspection Triage — **hackathon winner**
+<sub>**Grok Bot Hackathon** · Massachusetts Infrastructure, Bridges track · **team project, built in one day**</sub>
+
+> ### 🥇 We won.
+> One day, four people, a working system — and the judges picked it.
+
+A district bridge engineer gets a pile of new inspection reports, some of them scanned paper. This turns them into a **ranked list of draft work orders**, each citing the source file and page.
+
+- **Read** — every deficiency extracted with a quote, then code checks the quote really is on that page; scans go through vision
+- **Check** — deterministic cross-checks against the National Bridge Inventory, the previous inspection, the FHWA interval rule, open work orders, and NOAA flood events joined to the bridge's scour code
+- **Plan** — crew, earliest start under the winter ban on deck work, cost from real 2026 MassDOT bid prices
+- **Sign off** — the engineer approves, edits or rejects every item; rejection needs a reason, and everything lands in an append-only log
+
+**→ The model drafts. A person decides. Nothing is final without a signature.**
+
+`Python` `Grok` `Streamlit` `PyMuPDF` `pytest`
+
+**[Read the code →](https://github.com/charleslrt20/grok_hackathon)**
+<br><sub>Built with Charles, Paul and one more teammate</sub>
+
+</td>
 <td width="50%" valign="top">
 
 ### 📑 Keystone — does this filing still support the thesis?
@@ -39,10 +62,12 @@ And the honest part, written into the repository: those are **AI judges, not ana
 <br><sub>With Nicolas Hong, Robin Cen and Jose Plaza Carreras</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🍽️ Boston Inspection Risk Ranking
-<sub>**MIT 15.071 — The AI Edge** · Fall 2026</sub>
+<sub>**MIT 15.071 — The AI Edge** · Fall 2026 · **team project**</sub>
 
 Boston runs ~6,000 restaurant inspections a year. **59 % fail**, and no rule decides which visit comes first. We built one.
 
@@ -62,45 +87,21 @@ We also measured the fairness cost and shipped the version **without** location 
 <br><sub>With Nicolas Hong, Robin Cen and Jose Plaza Carreras</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 🌉 Bridge Inspection Triage
-<sub>**Grok Bot Hackathon** · Massachusetts Infrastructure · **team project, built in one day**</sub>
+### 🧠 Study Archive — retrieval that cites the slide
+<sub>Built and run solo · 🔒 private repository</sub>
 
-A district bridge engineer gets a pile of new inspection reports, some of them scanned paper. This turns them into a **ranked list of draft work orders**, each citing the source file and page.
+A semester produces a few hundred artefacts across Canvas, an inbox and a laptop. A general chatbot is worse than useless for revision: it answers from the internet, not from the professor's material.
 
-- **Read** — every deficiency extracted with a quote, then code checks the quote really is on that page; scans go through vision
-- **Check** — deterministic cross-checks against the National Bridge Inventory, the previous inspection, the FHWA interval rule, open work orders, and NOAA flood events joined to the bridge's scour code
-- **Plan** — crew, earliest start under the winter ban on deck work, cost from real 2026 MassDOT bid prices
-- **Sign off** — the engineer approves, edits or rejects every item; rejection needs a reason, and everything lands in an append-only log
+Everything that arrives is ingested, embedded into **pgvector**, organised into a concept graph, and answered by a tutor that **cites the exact slide**.
 
-**→ The model drafts. A person decides. Nothing is final without a signature.**
+Three retrieval arms — lexical, dense and concept — are fused **by rank, never by adding incomparable scores**, then reranked by a cross-encoder. Every ranking change is scored against a hand-built golden set, so a change is a measurement rather than an opinion.
 
-`Python` `Grok` `Streamlit` `PyMuPDF` `pytest`
+`Next.js` `TypeScript` `Prisma` `pgvector` `Claude API` `WebAuthn` `MCP`
+<sub>~15.6k lines · 30 database models · 40 API routes</sub>
 
-**[Read the code →](https://github.com/charleslrt20/grok_hackathon)**
-<br><sub>Built with Charles, Paul and one more teammate</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ AI Demand & Capital Allocation
-<sub>**Master's thesis** · MIT Sloan · Advisor: Prof. Roberto Rigobon</sub>
-
-Data centres are rewriting the load curve. This thesis asks where the money goes because of it — into gas as a bridge, or into clean generation.
-
-**The thesis is mine** — the question, the argument and the writing. What I built around it is the machinery that keeps it honest:
-
-- 📒 **Claims ledger** — no number is used until a primary source confirms it
-- 🗳️ **Decisions log** — every decision dated and attributed
-- 📝 **Tool-use log** — disclosure already written
-- 🔒 **Data rules** — licensed exports never leave MIT OneDrive
-
-**→ By May 2027 every figure should be re-derivable from its source, not remembered.**
-
-<sub>🔒 Private — happy to walk through the methodology.</sub>
+**[Read the case study →](CASE-STUDIES.md)**
 
 </td>
 </tr>
@@ -124,7 +125,7 @@ Data centres are rewriting the load curve. This thesis asks where the money goes
 
 <sub>Not a folder of unrelated side projects: one template, one shared knowledge layer, products on top of both.</sub>
 
-<p align="center"><img src="assets/systems.svg" alt="System map: hackathon-template forked into BuildYourMind, which built Way2Excellence V1 and The World's Journal; Study Archive supplies course material to the tutor, which was audited and rebuilt as Way2Excellence V2; the 15.071 project feeds the master's thesis." width="100%"></p>
+<p align="center"><img src="assets/systems.svg" alt="System map: hackathon-template forked into BuildYourMind, which built Way2Excellence V1 and The World's Journal; Study Archive supplies course material to the tutor, which was audited and rebuilt as Way2Excellence V2; a lane of team projects holds Keystone, the Boston inspection ranking and the winning Grok hackathon entry." width="100%"></p>
 
 <br>
 
