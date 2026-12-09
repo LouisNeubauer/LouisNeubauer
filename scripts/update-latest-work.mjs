@@ -60,8 +60,21 @@ function describeEvent(e) {
       const count = n ? `${n} commit${n === 1 ? '' : 's'}` : 'changes';
       return `Pushed ${count} to ${repo}${msg ? ` — ${escape(msg)}` : ''}`;
     }
-    case 'PullRequestEvent':
-      return `${e.payload.action === 'closed' && e.payload.pull_request?.merged ? 'Merged' : `${e.payload.action[0].toUpperCase()}${e.payload.action.slice(1)}`} PR [#${e.payload.number}](${e.payload.pull_request?.html_url}) in ${repo} — ${escape(e.payload.pull_request?.title)}`;
+    case 'PullRequestEvent': {
+      const n = e.payload?.number ?? e.payload?.pull_request?.number;
+      if (!n) return null;
+      // The payload does not always carry html_url or title. Build the link from
+      // the repository and number, which are always there, and leave the title
+      // off rather than printing an empty one — a link to `undefined` is worse
+      // than no link, and it shipped once already.
+      const url = e.payload.pull_request?.html_url || `https://github.com/${e.repo.name}/pull/${n}`;
+      const merged = e.payload.action === 'closed' && e.payload.pull_request?.merged;
+      const action = merged
+        ? 'Merged'
+        : `${e.payload.action[0].toUpperCase()}${e.payload.action.slice(1)}`;
+      const title = escape(e.payload.pull_request?.title);
+      return `${action} PR [#${n}](${url}) in ${repo}${title ? ` — ${title}` : ''}`;
+    }
     case 'CreateEvent':
       return `Created ${e.payload.ref_type}${e.payload.ref ? ` \`${escape(e.payload.ref)}\`` : ''} in ${repo}`;
     case 'ReleaseEvent':
@@ -106,10 +119,13 @@ export function render(repos, events) {
     }
   }
 
+  // Nothing with an empty or undefined link target is allowed through.
+  const linkIsBroken = (line) => /\]\(\s*(undefined|null)?\s*\)/.test(line);
+
   const feed = events
     .filter((e) => !shelved.has(String(e.repo?.name ?? '').toLowerCase()))
     .map(describeEvent)
-    .filter(Boolean)
+    .filter((line) => line && !linkIsBroken(line))
     .slice(0, MAX_EVENTS);
   if (feed.length) {
     if (lines.length) lines.push('');
