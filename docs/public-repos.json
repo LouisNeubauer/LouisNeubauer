@@ -1,0 +1,233 @@
+{
+ "generated": "2026-12-09",
+ "repos": [
+  {
+   "name": "LouisNeubauer/LouisNeubauer",
+   "description": "Profile README",
+   "language": "Shell",
+   "topics": [],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-09T23:43:06Z",
+   "url": "https://github.com/LouisNeubauer/LouisNeubauer"
+  },
+  {
+   "name": "LouisNeubauer/thesis-monitor",
+   "description": "Agent that re-checks an investment thesis against new public filings after the stock is bought",
+   "language": "Python",
+   "topics": [],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-09T03:16:34Z",
+   "url": "https://github.com/LouisNeubauer/thesis-monitor"
+  },
+  {
+   "name": "LouisNeubauer/The-AI-Edge---Restaurant-Inspection",
+   "description": "MIT 15.071 \"The AI Edge\" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk.",
+   "language": null,
+   "topics": [
+    "data-science",
+    "lightgbm",
+    "machine-learning",
+    "mit",
+    "public-policy",
+    "python"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T02:19:25Z",
+   "url": "https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection"
+  },
+  {
+   "name": "LouisNeubauer/The_card",
+   "description": "Le Wagon final project (2021) — a Ruby on Rails restaurant ordering app: accounts, menus, orders and QR-code table ordering.",
+   "language": "Ruby",
+   "topics": [
+    "bootcamp-project",
+    "devise",
+    "le-wagon",
+    "postgresql",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T02:01:17Z",
+   "url": "https://github.com/LouisNeubauer/The_card"
+  },
+  {
+   "name": "LouisNeubauer/R_a_R",
+   "description": "Le Wagon (2021) — Rails application scaffold from the final project sprint.",
+   "language": "Ruby",
+   "topics": [
+    "bootcamp-project",
+    "le-wagon",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:41Z",
+   "url": "https://github.com/LouisNeubauer/R_a_R"
+  },
+  {
+   "name": "LouisNeubauer/rails-yelp-mvp",
+   "description": "Le Wagon (2021) — Rails MVP scaffold: database setup and model generation.",
+   "language": "Ruby",
+   "topics": [
+    "activerecord",
+    "bootcamp-project",
+    "le-wagon",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:40Z",
+   "url": "https://github.com/LouisNeubauer/rails-yelp-mvp"
+  },
+  {
+   "name": "LouisNeubauer/rails-watch-list",
+   "description": "Le Wagon (2021) — many-to-many modelling in Rails: lists, movies and the bookmarks between them.",
+   "language": "Ruby",
+   "topics": [
+    "activerecord",
+    "bootcamp-project",
+    "le-wagon",
+    "postgresql",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:38Z",
+   "url": "https://github.com/LouisNeubauer/rails-watch-list"
+  },
+  {
+   "name": "LouisNeubauer/rails-wikinimous",
+   "description": "Le Wagon (2021) — full CRUD in Rails, written out one route at a time.",
+   "language": "Ruby",
+   "topics": [
+    "bootcamp-project",
+    "crud",
+    "le-wagon",
+    "rest",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:36Z",
+   "url": "https://github.com/LouisNeubauer/rails-wikinimous"
+  },
+  {
+   "name": "LouisNeubauer/rails-task-manager",
+   "description": "Le Wagon (2021) — the seven RESTful actions in Rails, written by hand.",
+   "language": "Ruby",
+   "topics": [
+    "bootcamp-project",
+    "crud",
+    "le-wagon",
+    "rest",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:35Z",
+   "url": "https://github.com/LouisNeubauer/rails-task-manager"
+  },
+  {
+   "name": "LouisNeubauer/rails-longest-word-game",
+   "description": "Le Wagon (2021) — sessions, form round-trips and an external API in Rails.",
+   "language": "Ruby",
+   "topics": [
+    "api",
+    "bootcamp-project",
+    "le-wagon",
+    "ruby",
+    "ruby-on-rails",
+    "sessions"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:33Z",
+   "url": "https://github.com/LouisNeubauer/rails-longest-word-game"
+  },
+  {
+   "name": "LouisNeubauer/rails-stupid-coaching",
+   "description": "Le Wagon (2021) — a first Rails controller: request in, response out, nothing hidden.",
+   "language": "Ruby",
+   "topics": [
+    "bootcamp-project",
+    "le-wagon",
+    "mvc",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:31Z",
+   "url": "https://github.com/LouisNeubauer/rails-stupid-coaching"
+  },
+  {
+   "name": "LouisNeubauer/Sailing-School",
+   "description": "Le Wagon (2021) — a landing page built from components in hand-written HTML and CSS.",
+   "language": "HTML",
+   "topics": [
+    "bootcamp-project",
+    "css",
+    "frontend",
+    "html",
+    "landing-page",
+    "le-wagon"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:30Z",
+   "url": "https://github.com/LouisNeubauer/Sailing-School"
+  },
+  {
+   "name": "LouisNeubauer/first-website",
+   "description": "Le Wagon (2021) — where it started: a personal profile page in raw HTML and CSS.",
+   "language": "HTML",
+   "topics": [
+    "bootcamp-project",
+    "css",
+    "frontend",
+    "html",
+    "le-wagon"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:46:28Z",
+   "url": "https://github.com/LouisNeubauer/first-website"
+  },
+  {
+   "name": "LouisNeubauer/Le_Card",
+   "description": "Le Wagon (2021) — the first pass at the restaurant ordering domain model in Ruby on Rails.",
+   "language": "Ruby",
+   "topics": [
+    "bootcamp-project",
+    "devise",
+    "le-wagon",
+    "ruby",
+    "ruby-on-rails"
+   ],
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-11-23T01:39:52Z",
+   "url": "https://github.com/LouisNeubauer/Le_Card"
+  },
+  {
+   "name": "LouisNeubauer/dotfiles",
+   "description": "Default configuration for Le Wagon's students",
+   "language": "Shell",
+   "topics": [],
+   "fork": true,
+   "archived": false,
+   "pushed_at": "2021-07-05T10:36:22Z",
+   "url": "https://github.com/LouisNeubauer/dotfiles"
+  }
+ ]
+}
