@@ -7,8 +7,20 @@ described accurately, and the page still renders properly. Nothing else.
 
 ## 1 · Find what changed
 
-List every repository the account can reach — **owned and contributed to alike**
-(`list_repos`). Compare against what the profile and `CASE-STUDIES.md` already name.
+A session started by a schedule has **no GitHub credentials and no repository
+tools**. It cannot list an account's repositories, cannot read a private one, and
+cannot push. Work from these two files in this repository instead:
+
+| File | What it holds | Kept by |
+|---|---|---|
+| `docs/public-repos.json` | Every public repository Louis owns, with description, language, topics and last push | the `latest-work` workflow, on every run |
+| `docs/also-contributed.json` | Repositories he contributed to but does not own — the API cannot list these | by hand; add a line when a team project starts |
+
+Clone any of them anonymously (`git clone --depth 1 https://github.com/OWNER/NAME`)
+and read it. Private repositories are out of reach: say so rather than guessing at
+them, and leave what the page already says about them alone.
+
+Compare both lists against what the profile and `CASE-STUDIES.md` already name.
 
 Three questions per repository:
 
@@ -23,9 +35,9 @@ throwaways, empty scaffolds. Say so in the report rather than padding the page.
 
 ## 2 · Read before writing
 
-**Attach and clone the repository and read it.** README, the plan or architecture
-docs, the manifest, the routes, the schema, the tests. Line and test counts come
-from counting, not estimating.
+**Clone the repository and read it.** README, the plan or architecture docs, the
+manifest, the routes, the schema, the tests. Line and test counts come from
+counting, not estimating.
 
 > **Never write a claim the repository does not support.** Not one number, not one
 > capability, not one adjective. If a detail cannot be verified, leave it out — an
@@ -95,13 +107,23 @@ Things that have actually broken here:
 
 ## 7 · Finish
 
-Commit each concern separately, with a message that says what was wrong and why the
-change fixes it. Push. Then report, briefly:
+**If you can push** (a session with the repository attached), commit each concern
+separately, with a message that says what was wrong and why the change fixes it, and
+push.
+
+**If you cannot push** — the usual case for a scheduled run — put the whole proposal
+in the report instead: the exact text to add or change, and where. It is then applied
+from a session that has the repository. Do not pretend the page was updated.
+
+Either way, report briefly:
 
 1. What was added or changed, and why
 2. What was deliberately left off
 3. Anything that needs the owner — a repository setting, a dead link, a judgement call
 4. Anything found wrong on the existing page, named plainly
+5. **One question for Louis: has he joined a team project this week that is not in
+   `docs/also-contributed.json`?** Nothing can discover those, so asking is the only
+   way they ever reach the page.
 
 If nothing changed, say so in one line. A quiet week is a valid outcome; inventing
 work to fill it is not.
