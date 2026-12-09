@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 360" width="1240" height="360" role="img" aria-label="Keystone pipeline: a thesis is split into approved pillars; EDGAR filings are parsed into sections; a fast model routes each filing, a strong model assesses it against the pillars, code verifies every quote against the source, weak verdicts are re-checked, and only a verified quote moves a pillar's status.">
+  <defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0B1220"/><stop offset="100%" stop-color="#0E1A2F"/></linearGradient>
+    <linearGradient id="kacc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#6366F1"/></linearGradient>
+    <marker id="ka" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94A3B8"/></marker>
+    <marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#EF4444"/></marker>
+    <style>
+      .n { font-family: ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif; font-size:13.5px; font-weight:700; fill:#F8FAFC; }
+      .d { font-family: ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif; font-size:10.5px; fill:#94A3B8; }
+      .k { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:9.5px; fill:#7DD3FC; letter-spacing:.7px; }
+      .no{ font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:10.5px; fill:#FCA5A5; letter-spacing:.4px; }
+      .ok{ font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:10.5px; fill:#FDBA74; letter-spacing:.4px; }
+    </style>
+  </defs>
+  <rect width="1240" height="360" rx="14" fill="url(#kbg)"/>
+  <rect x="0" y="0" width="1240" height="3" rx="1.5" fill="url(#kacc)"/>
+
+  <rect x="36" y="44" width="196" height="64" rx="10" fill="#1E293B" stroke="#38BDF8"/>
+  <text x="134" y="70" class="n" text-anchor="middle">Thesis</text>
+  <text x="134" y="88" class="d" text-anchor="middle">split into 3–5 pillars,</text>
+  <text x="134" y="102" class="d" text-anchor="middle">approved by the analyst</text>
+
+  <rect x="36" y="168" width="196" height="64" rx="10" fill="#1E293B" stroke="#38BDF8"/>
+  <text x="134" y="194" class="n" text-anchor="middle">SEC EDGAR</text>
+  <text x="134" y="212" class="d" text-anchor="middle">10-K · 10-Q · 8-K</text>
+  <text x="134" y="226" class="k" text-anchor="middle">PARSED INTO SECTIONS</text>
+
+  <rect x="286" y="168" width="176" height="64" rx="10" fill="#172033" stroke="#334155"/>
+  <text x="374" y="194" class="n" text-anchor="middle">Route</text>
+  <text x="374" y="212" class="d" text-anchor="middle">fast model decides</text>
+  <text x="374" y="226" class="d" text-anchor="middle">what is worth reading</text>
+
+  <rect x="516" y="106" width="196" height="76" rx="10" fill="#312E81" stroke="#818CF8"/>
+  <text x="614" y="134" class="n" text-anchor="middle">Assess</text>
+  <text x="614" y="152" class="d" text-anchor="middle">strong model, bounded</text>
+  <text x="614" y="166" class="d" text-anchor="middle">tool calls, per pillar</text>
+
+  <rect x="766" y="106" width="196" height="76" rx="10" fill="#7C2D12" stroke="#F97316"/>
+  <text x="864" y="134" class="n" text-anchor="middle">Verify in code</text>
+  <text x="864" y="152" class="d" text-anchor="middle">is the quote really</text>
+  <text x="864" y="166" class="d" text-anchor="middle">in the filing, word for word?</text>
+
+  <rect x="1012" y="106" width="192" height="76" rx="10" fill="#065F46" stroke="#10B981"/>
+  <text x="1108" y="134" class="n" text-anchor="middle">Status moves</text>
+  <text x="1108" y="152" class="d" text-anchor="middle">on track · to review</text>
+  <text x="1108" y="166" class="d" text-anchor="middle">invalidated</text>
+
+  <rect x="516" y="236" width="196" height="60" rx="10" fill="#172033" stroke="#334155"/>
+  <text x="614" y="261" class="n" text-anchor="middle">Re-check</text>
+  <text x="614" y="279" class="d" text-anchor="middle">weak verdicts only</text>
+
+  <g stroke="#94A3B8" stroke-width="1.6" fill="none" marker-end="url(#ka)">
+    <path d="M232 200 H280"/>
+    <path d="M462 200 H490 V144 H510"/>
+    <path d="M712 144 H760"/>
+    <path d="M962 144 H1006"/>
+    <path d="M134 108 V162"/>
+    <path d="M614 182 V230"/>
+    <path d="M712 266 H740 V160 H760"/>
+  </g>
+
+  <path d="M864 182 V246" stroke="#EF4444" stroke-width="1.6" fill="none" marker-end="url(#kr)" stroke-dasharray="5 4"/>
+  <rect x="766" y="252" width="196" height="46" rx="10" fill="#450A0A" stroke="#EF4444"/>
+  <text x="864" y="272" class="n" text-anchor="middle" fill="#FCA5A5">Nothing moves</text>
+  <text x="864" y="289" class="d" text-anchor="middle" fill="#FCA5A5">no verified quote, no verdict</text>
+
+  <text x="36" y="338" class="ok">EVERY READ CARRIES AN as_of DATE. NOTHING CAN SEE THE FUTURE.</text>
+</svg>

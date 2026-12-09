@@ -14,6 +14,7 @@
       .n    { font-family: ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif; font-size:15px; font-weight:700; fill:#F8FAFC; }
       .d    { font-family: ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif; font-size:11px; fill:#94A3B8; }
       .e    { font-family: ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif; font-size:10.5px; fill:#7DD3FC; }
+      .t    { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:8.5px; fill:#FDBA74; letter-spacing:.7px; }
       .pill { font-family: ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif; font-size:10px; font-weight:700; letter-spacing:.6px; }
     </style>
   </defs>
@@ -64,16 +65,29 @@
   <path d="M442 346 H494" stroke="#94A3B8" stroke-width="1.5" fill="none" marker-end="url(#sa)" stroke-dasharray="4 4"/>
   <text x="468" y="394" class="e" text-anchor="middle">audited, then rebuilt</text>
 
-  <!-- LANE 4 : RESEARCH -->
-  <text x="40" y="452" class="lane">RESEARCH</text>
-  <rect x="228" y="424" width="214" height="60" rx="10" fill="#7C2D12" stroke="#F97316"/>
-  <text x="335" y="449" class="n" text-anchor="middle">MIT 15.071</text>
-  <text x="335" y="467" class="d" text-anchor="middle">inspection risk ranking</text>
+  <!-- LANE 4 : TEAM & RESEARCH -->
+  <text x="40" y="446" class="lane">TEAM &amp;</text>
+  <text x="40" y="462" class="lane">RESEARCH</text>
 
-  <rect x="500" y="424" width="330" height="60" rx="10" fill="#7C2D12" stroke="#F97316"/>
-  <text x="665" y="449" class="n" text-anchor="middle">Master&#8217;s thesis</text>
-  <text x="665" y="467" class="d" text-anchor="middle">AI electricity demand &amp; capital allocation</text>
-  <path d="M442 454 H494" stroke="#94A3B8" stroke-width="1.6" fill="none" marker-end="url(#sa)"/>
+  <rect x="228" y="418" width="214" height="68" rx="10" fill="#7C2D12" stroke="#F97316"/>
+  <text x="335" y="442" class="n" text-anchor="middle">Keystone</text>
+  <text x="335" y="459" class="d" text-anchor="middle">filings vs investment thesis</text>
+  <text x="335" y="475" class="t" text-anchor="middle">MIT 15.071 · TEAM</text>
+
+  <rect x="476" y="418" width="214" height="68" rx="10" fill="#7C2D12" stroke="#F97316"/>
+  <text x="583" y="442" class="n" text-anchor="middle">Inspection ranking</text>
+  <text x="583" y="459" class="d" text-anchor="middle">Boston restaurants</text>
+  <text x="583" y="475" class="t" text-anchor="middle">MIT 15.071 · TEAM</text>
+
+  <rect x="724" y="418" width="214" height="68" rx="10" fill="#7C2D12" stroke="#F97316"/>
+  <text x="831" y="442" class="n" text-anchor="middle">Bridge triage</text>
+  <text x="831" y="459" class="d" text-anchor="middle">cited draft work orders</text>
+  <text x="831" y="475" class="t" text-anchor="middle">GROK HACKATHON · TEAM</text>
+
+  <rect x="972" y="418" width="226" height="68" rx="10" fill="#431407" stroke="#F97316"/>
+  <text x="1085" y="442" class="n" text-anchor="middle">Master&#8217;s thesis</text>
+  <text x="1085" y="459" class="d" text-anchor="middle">AI demand &amp; capital</text>
+  <text x="1085" y="475" class="t" text-anchor="middle">MIT SLOAN · SOLO</text>
 
   <!-- legend pill -->
   <rect x="1012" y="54" width="186" height="64" rx="10" fill="#0F172A" stroke="#1E293B"/>

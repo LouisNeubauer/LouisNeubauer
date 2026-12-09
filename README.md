@@ -22,6 +22,25 @@
 <tr>
 <td width="50%" valign="top">
 
+### 📑 Keystone — does this filing still support the thesis?
+<sub>**MIT 15.071 — The AI Edge** · Fall 2026 · **team project**</sub>
+
+An analyst's investment thesis is a handful of claims. Every new 10-K, 10-Q and 8-K either supports them or quietly does not — and nobody has time to read them all.
+
+Keystone splits a thesis into **3–5 pillars**, then rates each new filing against them: *on track*, *to review*, *invalidated* — **with a quote the code verifies word for word** against the filing. Every read carries an `as_of` date, so nothing can see the future.
+
+**→ Replayed a year of filings for 5 companies, 80 checks. Keystone and three adversarial AI judges agreed on 58. Of the 24 invalidations, the judges' 15 were all inside them — no misses.**
+
+And the honest part, written into the repository: those are **AI judges, not analysts**, one run, no human ground truth — and Keystone invalidates too readily.
+
+`Python` `Claude Opus + Haiku` `SEC EDGAR` `Streamlit` `pytest`
+
+**[Read the code →](https://github.com/LouisNeubauer/thesis-monitor)**
+<br><sub>With Nicolas Hong, Robin Cen and Jose Plaza Carreras</sub>
+
+</td>
+<td width="50%" valign="top">
+
 ### 🍽️ Boston Inspection Risk Ranking
 <sub>**MIT 15.071 — The AI Edge** · Fall 2026</sub>
 
@@ -41,6 +60,28 @@ We also measured the fairness cost and shipped the version **without** location 
 
 **[Read the full analysis →](https://github.com/nh13120/boston-restaurant-inspection-risk)**
 <br><sub>With Nicolas Hong, Robin Cen and Jose Plaza Carreras</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌉 Bridge Inspection Triage
+<sub>**Grok Bot Hackathon** · Massachusetts Infrastructure · **team project, built in one day**</sub>
+
+A district bridge engineer gets a pile of new inspection reports, some of them scanned paper. This turns them into a **ranked list of draft work orders**, each citing the source file and page.
+
+- **Read** — every deficiency extracted with a quote, then code checks the quote really is on that page; scans go through vision
+- **Check** — deterministic cross-checks against the National Bridge Inventory, the previous inspection, the FHWA interval rule, open work orders, and NOAA flood events joined to the bridge's scour code
+- **Plan** — crew, earliest start under the winter ban on deck work, cost from real 2026 MassDOT bid prices
+- **Sign off** — the engineer approves, edits or rejects every item; rejection needs a reason, and everything lands in an append-only log
+
+**→ The model drafts. A person decides. Nothing is final without a signature.**
+
+`Python` `Grok` `Streamlit` `PyMuPDF` `pytest`
+
+**[Read the code →](https://github.com/charleslrt20/grok_hackathon)**
+<br><sub>Built with Charles, Paul and one more teammate</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -106,6 +147,7 @@ Data centres are rewriting the load curve. This thesis asks where the money goes
 | System | The neural network | Kept honest by |
 |---|---|---|
 | **Retrieval** | `voyage-4-large` embeds every chunk into **1024-d vectors** in **pgvector**, cosine over an **HNSW index**; a **cross-encoder** reranks the shortlist | Dense, lexical and concept arms fused by **Reciprocal Rank Fusion** — ranks, never incomparable scores. Every change scored against a golden set. |
+| **Filing analysis** | A fast model routes each filing, a strong model assesses it against the thesis pillars with bounded tool calls, and a second pass re-checks every weak verdict | **Code verifies every quote** word for word against the filing; a status moves only on a verified quote, and every read carries an `as_of` date so nothing sees the future |
 | **Tutoring** | A large model answers; a **separate, smaller model verifies** it against the source before it is shown | Teaching material is authored in reviewable sessions, never improvised at request time |
 | **Risk ranking** | Gradient-boosted trees, plus a **fine-tuned MiniLM** over inspector comments | Settings frozen before the test years. The transformer gained **one point — and was not shipped.** |
 
@@ -119,6 +161,10 @@ Data centres are rewriting the load curve. This thesis asks where the money goes
 
 | Project | What it is | Stack | |
 |---|---|---|---|
+| **[Keystone](https://github.com/LouisNeubauer/thesis-monitor)** 🔗 | Rates each new SEC filing against an investment thesis, with every verdict tied to a quote the code checks word for word <br><sub>MIT 15.071 · team project</sub> | `Python` `Claude` `SEC EDGAR` | 🟢 Public |
+| **[Bridge Inspection Triage](https://github.com/charleslrt20/grok_hackathon)** 🔗 | Inspection reports, scans included, turned into ranked and cited draft work orders an engineer signs off <br><sub>Grok Bot Hackathon · team project</sub> | `Python` `Grok` `Streamlit` | 🟢 Public |
+| **Second Brain** 🔒 | Indexes the folders you choose and returns ranked excerpts with their original file locations — local, single user, offline after setup | `Python` `SQLite` `sqlite-vec` `FTS5` | 🟡 Building |
+| **Way2Success** 🔒 | The tutor rebuilt: course material into lessons, flashcards, quizzes and interactive figures, every fact traced to its source | `Next.js` `TypeScript` | 🟡 Building |
 | **Study Archive** 🔒 | A semester of course material, embedded into pgvector and answerable by a tutor that **cites the exact slide** | `Next.js` `TypeScript` `Prisma` `pgvector` `MCP` | 🟢 Running |
 | **Way2Excellence V1** 🔒 | Teaches every topic from zero and **proves it skipped nothing** — each fact chipped with its source | `JavaScript` `Vercel` `Neon` `Nemotron` | 🟢 Live |
 | **[The World's Journal](https://the-worlds-journal-v1.vercel.app)** 🔗 | Long-form publishing, built on one hard rule: **nothing goes public that the writer did not publish** | `JavaScript` `Vercel` `Postgres` | 🟢 Live |

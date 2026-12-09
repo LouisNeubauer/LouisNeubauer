@@ -1,7 +1,7 @@
 <h1 align="center">Case studies</h1>
 
 <p align="center">
-  <b>Three systems I built and run — what they do, and the decisions that made them work.</b><br>
+  <b>What they do, and the decisions that made them work.</b><br>
   <sub>The repositories are private. The thinking is not.</sub>
 </p>
 
@@ -9,7 +9,36 @@
 
 ---
 
-# 1 · Study Archive — retrieval that cites the slide
+# Keystone — does this filing still support the thesis?
+
+<sub>**MIT 15.071 — The AI Edge**, Fall 2026 · **team project** with Nicolas Hong, Robin Cen and Jose Plaza Carreras · [code](https://github.com/LouisNeubauer/thesis-monitor)</sub>
+
+**The problem.** An analyst's investment thesis is a handful of claims. Every new 10-K, 10-Q and 8-K either supports them or quietly does not — and nobody reads every filing for every position.
+
+**What it does.** A strong model splits the thesis into **3–5 pillars** the analyst approves. For each new filing it rates the pillars it touches *on track*, *to review* or *invalidated* — and **a status only ever moves on a quote the code has verified word for word** against the filing text.
+
+<p align="center"><img src="assets/keystone.svg" alt="Keystone pipeline: EDGAR filings are parsed into sections; a fast model routes each filing, a strong model assesses it against approved pillars with bounded tool calls, code verifies every quote against the source, weak verdicts are re-checked, and only a verified quote moves a pillar's status." width="100%"></p>
+
+### The decisions that matter
+
+**The model proposes; code decides.** A verdict without a quote that is literally in the filing does not land. That single rule is what separates this from a chatbot with an opinion about Costco.
+
+**No look-ahead, by construction.** Every read carries an `as_of` date. A backtest that can see next quarter's filing is not a backtest, and the easiest way to fake a good result is to let it.
+
+**Spend the strong model where it changes the answer.** A cheap model routes each filing; the strong one assesses, with a bounded number of tool calls; a second pass re-checks only the weak verdicts. Cost follows difficulty, not volume.
+
+**The evaluation says what it is worth — and what it is not.** A year of filings for five companies, four pillars, four quarters: 80 checks. Keystone and three adversarial AI judges agreed on **58**. Of Keystone's **24** invalidations, the judges' **15** were all inside them — **no misses, nine extra flags.**
+
+> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only.
+
+That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
+
+`Python` · `Claude Opus + Haiku` · `SEC EDGAR` · `SQLite` · `Streamlit` · `pytest`
+<sub>~9.2k lines · 12 test files · 138 commits</sub>
+
+---
+
+# Study Archive — retrieval that cites the slide
 
 **The problem.** A semester produces a few hundred artefacts across Canvas, an inbox and a laptop. A general-purpose chatbot is worse than useless for revision: it answers confidently from the internet rather than from the professor's actual material.
 
@@ -38,7 +67,7 @@
 
 ---
 
-# 2 · Way2Excellence V1 — a tutor that proves it skipped nothing
+# Way2Excellence V1 — a tutor that proves it skipped nothing
 
 **The problem.** Study tools either drill you on what you already picked, or improvise explanations that sound right. Neither tells you what to do at eleven at night.
 
@@ -59,7 +88,7 @@
 
 ---
 
-# 3 · The World's Journal — publishing that respects the writer
+# The World's Journal — publishing that respects the writer
 
 <p align="center"><b><a href="https://the-worlds-journal-v1.vercel.app">Open it →</a></b>  <sub>· live, no sign-in needed to read</sub></p>
 
