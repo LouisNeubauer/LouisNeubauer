@@ -44,6 +44,7 @@ A district bridge engineer gets a pile of new inspection reports, some of them s
 - **Check** — deterministic cross-checks against the National Bridge Inventory, the previous inspection, the FHWA interval rule, open work orders, and NOAA flood events joined to the bridge's scour code
 - **Plan** — crew, earliest start under the winter ban on deck work, cost from real 2026 MassDOT bid prices
 - **Sign off** — the engineer approves, edits or rejects every item; rejection needs a reason, and everything lands in an append-only log
+- **Follow through** — approved work exports in the district's format, and Grok drafts the memo to the District Highway Director and the letters to the towns that own the bridges, each with the Small Bridge Program eligibility check
 
 **→ The model drafts. A person decides. Nothing is final without a signature.**
 
