@@ -258,20 +258,20 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 | Repository | What it is | Last update |
 |---|---|---|
 | **[thesis-monitor](https://github.com/LouisNeubauer/thesis-monitor)** | Agent that re-checks an investment thesis against new public filings after the stock is bought <sub>`Python`</sub> | today |
-| **[The-AI-Edge---Restaurant-Inspection](https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection)** | MIT 15.071 "The AI Edge" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk. | 16 days ago |
+| **[The-AI-Edge---Restaurant-Inspection](https://github.com/LouisNeubauer/The-AI-Edge---Restaurant-Inspection)** | MIT 15.071 "The AI Edge" — ranking Boston's 6,000 yearly restaurant inspections by risk of failing. Full analysis in nh13120/boston-restaurant-inspection-risk. | 17 days ago |
 
 <details>
 <summary><b>Recent public activity</b></summary>
 
+- Opened PR [#3](https://github.com/LouisNeubauer/LouisNeubauer/pull/3) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
+- Opened PR [#2](https://github.com/LouisNeubauer/LouisNeubauer/pull/2) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
+- Opened PR [#1](https://github.com/LouisNeubauer/LouisNeubauer/pull/1) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
 - Merged PR [#28](https://github.com/LouisNeubauer/thesis-monitor/pull/28) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
 - Opened PR [#28](https://github.com/LouisNeubauer/thesis-monitor/pull/28) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
-- Merged PR [#27](https://github.com/LouisNeubauer/thesis-monitor/pull/27) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
-- Opened PR [#27](https://github.com/LouisNeubauer/thesis-monitor/pull/27) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
-- Merged PR [#26](https://github.com/LouisNeubauer/thesis-monitor/pull/26) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
 
 </details>
 
-<sub>Rebuilt automatically — last run 2026-12-09.</sub>
+<sub>Rebuilt automatically — last run 2026-12-10.</sub>
 
 <!-- LATEST-WORK:END -->
 
