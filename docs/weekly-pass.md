@@ -7,9 +7,13 @@ described accurately, and the page still renders properly. Nothing else.
 
 ## 1 · Find what changed
 
-A session started by a schedule has **no GitHub credentials and no repository
-tools**. It cannot list an account's repositories, cannot read a private one, and
-cannot push. Work from these two files in this repository instead:
+**First, find out whether you can write.** In this repository, run
+`git push --dry-run origin HEAD`. If it succeeds, you apply your changes yourself
+(§7). If it is refused, you do the whole pass anyway and hand back a proposal —
+say so plainly rather than implying the page was updated.
+
+Either way you cannot list an account's repositories and cannot read a private
+one. Work from these two files instead:
 
 | File | What it holds | Kept by |
 |---|---|---|
@@ -107,13 +111,16 @@ Things that have actually broken here:
 
 ## 7 · Finish
 
-**If you can push** (a session with the repository attached), commit each concern
-separately, with a message that says what was wrong and why the change fixes it, and
-push.
+**If you can push**, commit each concern separately, with a message that says what
+was wrong and why the change fixes it, ending each with
+`Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>`. If a push is rejected as
+non-fast-forward, fetch with a depth and rebase onto the remote rather than forcing.
+Then re-read each changed file from GitHub and confirm your change is really there —
+never report success from a local commit.
 
-**If you cannot push** — the usual case for a scheduled run — put the whole proposal
-in the report instead: the exact text to add or change, and where. It is then applied
-from a session that has the repository. Do not pretend the page was updated.
+**If you cannot push**, put the whole proposal in the report instead: the exact text
+to add or change, and where, complete enough that another session needs no re-reading.
+Do not pretend the page was updated.
 
 Either way, report briefly:
 
