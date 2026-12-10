@@ -62,7 +62,9 @@ An analyst's investment thesis is a handful of claims. Every new 10-K, 10-Q and 
 
 Keystone splits a thesis into **3–5 pillars**, then rates each new filing against them: *on track*, *to review*, *invalidated* — **with a quote the code verifies word for word** against the filing. Every read carries an `as_of` date, so nothing can see the future.
 
-**→ Replayed a year of filings for 5 companies, 80 checks. Keystone and three adversarial AI judges agreed on 58. Of the 24 invalidations, the judges' 15 were all inside them — no misses.**
+**→ Replayed a year of filings for 5 companies, 80 checks. Keystone and three adversarial AI judges agreed on 58. Every one of the judges' 15 invalidations sat inside Keystone's 24 — not one missed.**
+
+The miss it does make is the softer call: of the judges' 24 *to review*, Keystone returned 4 as *on track*.
 
 And the honest part, written into the repository: those are **AI judges, not analysts**, one run, no human ground truth — and Keystone invalidates too readily.
 
