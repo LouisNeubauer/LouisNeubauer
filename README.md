@@ -89,7 +89,7 @@ Boston runs ~6,000 restaurant inspections a year. **59 % fail**, and no rule dec
 
 **→ 349 of the year's failures surface in the first fifth of visits instead of later (333–364), 1.1 weeks sooner — same inspectors, same budget, same yearly total.**
 
-We also measured the fairness cost and shipped the version **without** location features: equal accuracy, far more even coverage across Dorchester and Roxbury.
+We also measured the fairness cost and **recommend** the version without location: accuracy within noise at 88.7 %, and Dorchester and Roxbury — which fail equally often — take 35 % and 24 % of the early visits instead of 46 % and 19 %.
 
 `Python` `LightGBM` `XGBoost` `scikit-learn` `MiniLM`
 
