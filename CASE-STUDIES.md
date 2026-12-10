@@ -33,7 +33,7 @@
 
 It does miss the softer call. Of the judges' **24** *to review* checks, Keystone returned 4 as *on track* and 2 as uncertain — twice reading direction where the pillar asked about distance, as when a raised revenue forecast still fell short of the growth the thesis required.
 
-> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only. The run also predates the self-check below, which has not been measured at all.
+> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only. The run also predates the self-check described above, which has not been measured at all.
 
 That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
 
