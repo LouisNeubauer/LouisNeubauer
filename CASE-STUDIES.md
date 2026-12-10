@@ -27,6 +27,8 @@
 
 **Spend the strong model where it changes the answer.** A cheap model routes each filing; the strong one assesses, with a bounded number of tool calls; a second pass re-checks only the weak verdicts. Cost follows difficulty, not volume.
 
+**The analyst's ruling is kept, not discarded.** Every card can be agreed with, disagreed with or corrected with a reason, and the last three rulings on a pillar are fed into the next prompt for it. The repository is careful about how far that goes: tuning on a firm's own log of rulings is named as a possible moat, and marked untested.
+
 **The evaluation says what it is worth — and what it is not.** A year of filings for five companies, four pillars, four quarters: 80 checks. Keystone and three adversarial AI judges agreed on **58**. Of Keystone's **24** invalidations, the judges' **15** were all inside them — **no invalidation missed, nine extra flags.**
 
 It does miss the softer call. Of the judges' **24** *to review* checks, Keystone returned 4 as *on track* and 2 as uncertain — twice reading direction where the pillar asked about distance, as when a raised revenue forecast still fell short of the growth the thesis required.
