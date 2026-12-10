@@ -50,7 +50,7 @@ A district bridge engineer gets a pile of new inspection reports, some of them s
 `Python` `Grok` `Streamlit` `PyMuPDF` `pytest`
 
 **[Read the code →](https://github.com/charleslrt20/grok_hackathon)**
-<br><sub>Built with Charles, Paul and one more teammate</sub>
+<br><sub>Built with Charles, Paul and Achille</sub>
 
 </td>
 <td width="50%" valign="top">
