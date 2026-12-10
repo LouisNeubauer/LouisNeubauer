@@ -159,6 +159,7 @@ Three retrieval arms — lexical, dense and concept — are fused **by rank, nev
 
 | System | The neural network | Kept honest by |
 |---|---|---|
+| **Report reading** | **Grok** pulls every deficiency out of an inspection report with its quote and page; a scan with no text layer goes through **Grok vision** | **Code checks the quote really is on the page it cites.** Guardrails sit on both sides of every call: a question to the assistant is screened before it reaches Grok, everything Grok writes is checked before anyone sees it, and report text is handed over as data, never as instructions |
 | **Retrieval** | `voyage-4-large` embeds every chunk into **1024-d vectors** in **pgvector**, cosine over an **HNSW index**; a **cross-encoder** reranks the shortlist | Dense, lexical and concept arms fused by **Reciprocal Rank Fusion** — ranks, never incomparable scores. Every change scored against a golden set. |
 | **Filing analysis** | A fast model routes each filing, a strong model assesses it against the thesis pillars with bounded tool calls, and a second pass re-checks every weak verdict | **Code verifies every quote** word for word against the filing; a status moves only on a verified quote, and every read carries an `as_of` date so nothing sees the future |
 | **Tutoring** | A large model answers; a **separate, smaller model verifies** it against the source before it is shown | Teaching material is authored in reviewable sessions, never improvised at request time |
