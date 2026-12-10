@@ -36,7 +36,7 @@ It does miss the softer call. Of the judges' **24** *to review* checks, Keystone
 That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
 
 `Python` · `Claude Opus + Haiku` · `SEC EDGAR` · `SQLite` · `Streamlit` · `pytest`
-<sub>~9.2k lines · 12 test files · 138 commits</sub>
+<sub>~9.2k lines · 10 test files, 129 tests · 138 commits</sub>
 
 ---
 
