@@ -1,12 +1,18 @@
 # The weekly task
 
-## Why it has to be created in the claude.ai interface
+**Live since 2026-12-10.** Runs Mondays, 06:12 America/New_York, and pushes its own
+changes. Its first run confirmed write access with `git push --dry-run`: *"Push works."*
 
-A scheduled task created from inside a Claude session cannot attach a repository, so
-its runs can read public code but **cannot push**. A task created in the claude.ai
-scheduled-tasks interface can, because the repository is chosen there — that is how
-the daily teaching agent on `tutor-bym-1` works, and it has pushed a branch a day
-since November.
+## Why it must be created in the claude.ai interface
+
+A scheduled task created from inside a Claude session **cannot attach a repository**,
+so its runs can read public code but cannot push — tested twice on 2026-12-10, once
+with the repository listed on a dedicated environment, which did not help either. A
+task created in the **claude.ai scheduled-tasks interface** can, because the
+repository is chosen there and arrives already cloned and credentialed.
+
+If this task ever has to be rebuilt, rebuild it there. Do not spend an afternoon
+rediscovering this.
 
 ## Settings
 
@@ -14,10 +20,14 @@ since November.
 |---|---|
 | Name | `Weekly GitHub profile update` |
 | **Repository** | **`LouisNeubauer/LouisNeubauer`** ← the field that makes pushing work |
-| Schedule | Weekly · Monday · 06:36 · America/New_York |
+| Schedule | Weekly · Monday · morning · America/New_York |
 | Notifications | Push on |
 
-## The prompt — copy everything between the lines
+## The prompt
+
+Four paragraphs, and no more — the procedure lives in `docs/weekly-pass.md`, which
+the run reads anyway. Improve the procedure by editing that file; the task itself
+never has to change again.
 
 ---
 
@@ -31,6 +41,12 @@ Finish with the short report the standard asks for.
 
 ---
 
-That is all it needs. Everything else lives in `docs/weekly-pass.md`, so the
-procedure can be improved later by editing that file — the task itself never has to
-change again.
+## What it cannot do
+
+- **Private repositories** are invisible to it. It leaves what the pages say about
+  them alone rather than guessing.
+- **Repositories owned by other people** cannot be discovered — no API lists them.
+  That is why `docs/also-contributed.json` is kept by hand, and why the run asks
+  every week whether a new team project has started.
+- **Repository settings** — description, topics, visibility — cannot be written from
+  a cloud session. They belong in `scripts/apply-repo-metadata.sh`.
