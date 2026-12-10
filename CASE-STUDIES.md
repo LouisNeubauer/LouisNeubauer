@@ -21,7 +21,7 @@
 
 ### The decisions that matter
 
-**The model proposes; code decides.** A verdict without a quote that is literally in the filing does not land. That single rule is what separates this from a chatbot with an opinion about Costco.
+**The model proposes; code decides.** A verdict without a quote that is literally in the filing does not land. That single rule is what separates this from a chatbot with an opinion about Costco. Across the run, **432 of 432 quotes were found word for word** in the filing they cite — which proves the evidence is real, not that it supports the rating.
 
 **No look-ahead, by construction.** Every read carries an `as_of` date. A backtest that can see next quarter's filing is not a backtest, and the easiest way to fake a good result is to let it.
 
@@ -31,7 +31,7 @@
 
 It does miss the softer call. Of the judges' **24** *to review* checks, Keystone returned 4 as *on track* and 2 as uncertain — twice reading direction where the pillar asked about distance, as when a raised revenue forecast still fell short of the growth the thesis required.
 
-> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only.
+> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only. The run also predates the self-check below, which has not been measured at all.
 
 That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
 
