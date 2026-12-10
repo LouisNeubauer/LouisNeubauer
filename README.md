@@ -87,7 +87,7 @@ Boston runs ~6,000 restaurant inspections a year. **59 % fail**, and no rule dec
 | Best hand-written rule | 80.3 % |
 | **LightGBM model** | **88.1 %** |
 
-**→ ~324 more failures caught a year, 1.1 weeks sooner — same inspectors, same budget.**
+**→ 349 of the year's failures surface in the first fifth of visits instead of later (333–364), 1.1 weeks sooner — same inspectors, same budget, same yearly total.**
 
 We also measured the fairness cost and shipped the version **without** location features: equal accuracy, far more even coverage across Dorchester and Roxbury.
 
