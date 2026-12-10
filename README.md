@@ -48,6 +48,7 @@ A district bridge engineer gets a pile of new inspection reports, some of them s
 **→ The model drafts. A person decides. Nothing is final without a signature.**
 
 `Python` `Grok` `Streamlit` `PyMuPDF` `pytest`
+<sub>~12.1k lines · 25 test files, 237 tests · every commit on one day</sub>
 
 **[Read the code →](https://github.com/charleslrt20/grok_hackathon)**
 <br><sub>Built with Charles, Paul and one more teammate</sub>
