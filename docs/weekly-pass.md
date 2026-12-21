@@ -12,6 +12,13 @@ described accurately, and the page still renders properly. Nothing else.
 (§7). If it is refused, you do the whole pass anyway and hand back a proposal —
 say so plainly rather than implying the page was updated.
 
+**Then read the open pull requests** — `gh api repos/LouisNeubauer/LouisNeubauer/pulls`.
+A pass can push a branch and still never reach the page: if earlier branches are
+waiting, `main` still carries the old text, and this pass will rediscover the same
+errors and write them a second time. Read what is already proposed, leave those
+fixes to the branch that holds them, and spend this pass on what no open branch
+covers. Never merge one yourself — say in the report which are waiting.
+
 Either way you cannot list an account's repositories and cannot read a private
 one. Work from these two files instead:
 
