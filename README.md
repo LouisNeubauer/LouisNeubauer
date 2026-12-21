@@ -168,7 +168,7 @@ Three retrieval arms — lexical, dense and concept — are fused **by rank, nev
 
 ## 📦 Projects
 
-<sub>The repositories are private — <b><a href="CASE-STUDIES.md">the case studies</a></b> show the screens and the decisions behind three of them.</sub>
+<sub>Two of these are public; the rest are private — <b><a href="CASE-STUDIES.md">the case studies</a></b> show the screens and the decisions behind three of them.</sub>
 
 | Project | What it is | Stack | |
 |---|---|---|---|

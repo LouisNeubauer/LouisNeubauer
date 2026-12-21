@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>What they do, and the decisions that made them work.</b><br>
-  <sub>The repositories are private. The thinking is not.</sub>
+  <sub>Most of the repositories are private. The thinking is not.</sub>
 </p>
 
 <p align="center"><a href="https://github.com/LouisNeubauer">← back to profile</a></p>
