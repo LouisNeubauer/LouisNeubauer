@@ -21,20 +21,24 @@
 
 ### The decisions that matter
 
-**The model proposes; code decides.** A verdict without a quote that is literally in the filing does not land. That single rule is what separates this from a chatbot with an opinion about Costco.
+**The model proposes; code decides.** A verdict without a quote that is literally in the filing does not land. That single rule is what separates this from a chatbot with an opinion about Costco. Across the run, **432 of 432 quotes were found word for word** in the filing they cite — which proves the evidence is real, not that it supports the rating.
 
 **No look-ahead, by construction.** Every read carries an `as_of` date. A backtest that can see next quarter's filing is not a backtest, and the easiest way to fake a good result is to let it.
 
 **Spend the strong model where it changes the answer.** A cheap model routes each filing; the strong one assesses, with a bounded number of tool calls; a second pass re-checks only the weak verdicts. Cost follows difficulty, not volume.
 
-**The evaluation says what it is worth — and what it is not.** A year of filings for five companies, four pillars, four quarters: 80 checks. Keystone and three adversarial AI judges agreed on **58**. Of Keystone's **24** invalidations, the judges' **15** were all inside them — **no misses, nine extra flags.**
+**The analyst's ruling is kept, not discarded.** Every card can be agreed with, disagreed with or corrected with a reason, and the last three rulings on a pillar are fed into the next prompt for it. The repository is careful about how far that goes: tuning on a firm's own log of rulings is named as a possible moat, and marked untested.
 
-> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only.
+**The evaluation says what it is worth — and what it is not.** A year of filings for five companies, four pillars, four quarters: 80 checks. Keystone and three adversarial AI judges agreed on **58**. Of Keystone's **24** invalidations, the judges' **15** were all inside them — **no invalidation missed, nine extra flags.**
+
+It does miss the softer call. Of the judges' **24** *to review* checks, Keystone returned 4 as *on track* and 2 as uncertain — twice reading direction where the pillar asked about distance, as when a raised revenue forecast still fell short of the growth the thesis required.
+
+> And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only. The run also predates the self-check described above, which has not been measured at all.
 
 That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
 
 `Python` · `Claude Opus + Haiku` · `SEC EDGAR` · `SQLite` · `Streamlit` · `pytest`
-<sub>~9.2k lines · 12 test files · 138 commits</sub>
+<sub>~9.2k lines · 10 test files, 129 tests · 138 commits</sub>
 
 ---
 
