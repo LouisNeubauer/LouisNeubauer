@@ -263,11 +263,11 @@ Branch-and-review from day one, nine weeks into learning to code. That is the pa
 <details>
 <summary><b>Recent public activity</b></summary>
 
+- Opened PR [#4](https://github.com/LouisNeubauer/LouisNeubauer/pull/4) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
 - Created branch `claude/confident-tesla-pq1b74` in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
 - Opened PR [#3](https://github.com/LouisNeubauer/LouisNeubauer/pull/3) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
 - Opened PR [#2](https://github.com/LouisNeubauer/LouisNeubauer/pull/2) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
 - Opened PR [#1](https://github.com/LouisNeubauer/LouisNeubauer/pull/1) in [`LouisNeubauer/LouisNeubauer`](https://github.com/LouisNeubauer/LouisNeubauer)
-- Merged PR [#28](https://github.com/LouisNeubauer/thesis-monitor/pull/28) in [`LouisNeubauer/thesis-monitor`](https://github.com/LouisNeubauer/thesis-monitor)
 
 </details>
 
