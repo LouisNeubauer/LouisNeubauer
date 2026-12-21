@@ -34,7 +34,7 @@
 That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
 
 `Python` · `Claude Opus + Haiku` · `SEC EDGAR` · `SQLite` · `Streamlit` · `pytest`
-<sub>~9.2k lines · 12 test files · 138 commits</sub>
+<sub>~9.2k lines · 10 test files · 138 commits</sub>
 
 ---
 
