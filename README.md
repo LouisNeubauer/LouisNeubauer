@@ -44,13 +44,14 @@ A district bridge engineer gets a pile of new inspection reports, some of them s
 - **Check** — deterministic cross-checks against the National Bridge Inventory, the previous inspection, the FHWA interval rule, open work orders, and NOAA flood events joined to the bridge's scour code
 - **Plan** — crew, earliest start under the winter ban on deck work, cost from real 2026 MassDOT bid prices
 - **Sign off** — the engineer approves, edits or rejects every item; rejection needs a reason, and everything lands in an append-only log
+- **Follow through** — approved work exports in the district's format, and Grok drafts the memo to the District Highway Director and the letters to the towns that own the bridges, each with the Small Bridge Program eligibility check
 
 **→ The model drafts. A person decides. Nothing is final without a signature.**
 
 `Python` `Grok` `Streamlit` `PyMuPDF` `pytest`
 
 **[Read the code →](https://github.com/charleslrt20/grok_hackathon)**
-<br><sub>Built with Charles, Paul and one more teammate</sub>
+<br><sub>Built with Charles, Paul and Achille</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -61,6 +62,8 @@ A district bridge engineer gets a pile of new inspection reports, some of them s
 An analyst's investment thesis is a handful of claims. Every new 10-K, 10-Q and 8-K either supports them or quietly does not — and nobody has time to read them all.
 
 Keystone splits a thesis into **3–5 pillars**, then rates each new filing against them: *on track*, *to review*, *invalidated* — **with a quote the code verifies word for word** against the filing. Every read carries an `as_of` date, so nothing can see the future.
+
+When the analyst rules on a card, the last three rulings on that pillar join the next prompt — behind that same `as_of` filter, so the feedback cannot see the future either. They calibrate the read; only a verified quote still moves a status.
 
 **→ Replayed a year of filings for 5 companies, 80 checks. Keystone and three adversarial AI judges agreed on 58. Of the 24 invalidations, the judges' 15 were all inside them — no misses.**
 
@@ -157,6 +160,7 @@ Three retrieval arms — lexical, dense and concept — are fused **by rank, nev
 
 | System | The neural network | Kept honest by |
 |---|---|---|
+| **Report reading** | **Grok** pulls every deficiency out of an inspection report with its quote and page; a scan with no text layer goes through **Grok vision** | **Code checks the quote really is on the page it cites.** Guardrails sit on both sides of every call: a question to the assistant is screened before it reaches Grok, everything Grok writes is checked before anyone sees it, and report text is handed over as data, never as instructions |
 | **Retrieval** | `voyage-4-large` embeds every chunk into **1024-d vectors** in **pgvector**, cosine over an **HNSW index**; a **cross-encoder** reranks the shortlist | Dense, lexical and concept arms fused by **Reciprocal Rank Fusion** — ranks, never incomparable scores. Every change scored against a golden set. |
 | **Filing analysis** | A fast model routes each filing, a strong model assesses it against the thesis pillars with bounded tool calls, and a second pass re-checks every weak verdict | **Code verifies every quote** word for word against the filing; a status moves only on a verified quote, and every read carries an `as_of` date so nothing sees the future |
 | **Tutoring** | A large model answers; a **separate, smaller model verifies** it against the source before it is shown | Teaching material is authored in reviewable sessions, never improvised at request time |

@@ -27,6 +27,8 @@
 
 **Spend the strong model where it changes the answer.** A cheap model routes each filing; the strong one assesses, with a bounded number of tool calls; a second pass re-checks only the weak verdicts. Cost follows difficulty, not volume.
 
+**Feedback calibrates the read; it never counts as evidence.** The analyst agrees or disagrees with each card and says why. The last three rulings on that pillar are then added to the next prompt — filtered by the same `as_of` as every other read, so the feedback cannot see the future either. The prompt says plainly that rulings are *not* evidence about the company: every verdict still needs its own verified quotes. And a run with no feedback — the evaluation below — sends exactly the prompt without them, so the numbers are not quietly a product of the loop.
+
 **The evaluation says what it is worth — and what it is not.** A year of filings for five companies, four pillars, four quarters: 80 checks. Keystone and three adversarial AI judges agreed on **58**. Of Keystone's **24** invalidations, the judges' **15** were all inside them — **no misses, nine extra flags.**
 
 > And written into the repository, not buried: these are **AI judges, not analysts.** One run. No human ground truth. Keystone invalidates too readily, and reads filings only.
@@ -34,7 +36,7 @@
 That last paragraph is the part worth keeping. A number you cannot caveat is a number you should not publish.
 
 `Python` · `Claude Opus + Haiku` · `SEC EDGAR` · `SQLite` · `Streamlit` · `pytest`
-<sub>~9.2k lines · 12 test files · 138 commits</sub>
+<sub>~9.2k lines · 10 test files · 138 commits</sub>
 
 ---
 
