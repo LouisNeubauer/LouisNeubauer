@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>What they do, and the decisions that made them work.</b><br>
-  <sub>The repositories are private. The thinking is not.</sub>
+  <sub>Most of the repositories are private. The thinking is not.</sub>
 </p>
 
 <p align="center"><a href="https://github.com/LouisNeubauer">← back to profile</a></p>
@@ -110,7 +110,7 @@ That last paragraph is the part worth keeping. A number you cannot caveat is a n
 ---
 
 <p align="center">
-  <sub>All three run on a template I maintain, where a strict CSP with Trusted Types, parameterised SQL,<br>
+  <sub>The three web projects above run on a template I maintain, where a strict CSP with Trusted Types, parameterised SQL,<br>
   secret scanning, an AI budget guard and accessibility checks are enforced by hooks, by CI,<br>
   and again by a live check after every deploy.</sub>
 </p>
