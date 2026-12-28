@@ -7,7 +7,16 @@ described accurately, and the page still renders properly. Nothing else.
 
 ## 1 · Find what changed
 
-**First, find out whether you can write.** In this repository, run
+**First, read the open pull requests.** Run
+`gh api repos/LouisNeubauer/LouisNeubauer/pulls --jq '.[] | "\(.number) \(.head.ref) \(.title)"'`
+and read the diff of each one. Every past pass pushed a branch and opened a pull
+request, and until one is merged `main` still carries the error it corrects — so the
+page you are reading is not the page the last pass left. A correction already waiting
+in a branch is not rediscovered and rewritten in different words; that produces a merge
+conflict and nothing else. If every change you would make is already in an open branch,
+make none, and say in the report that the backlog is the thing blocking the page.
+
+**Then find out whether you can write.** In this repository, run
 `git push --dry-run origin HEAD`. If it succeeds, you apply your changes yourself
 (§7). If it is refused, you do the whole pass anyway and hand back a proposal —
 say so plainly rather than implying the page was updated.
